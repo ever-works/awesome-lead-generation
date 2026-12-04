@@ -44,6 +44,7 @@ A curated directory of B2B contact data, enrichment APIs, intent data and prospe
 
 - [Mautic](https://www.mautic.org/) - Mautic is an open-source marketing automation platform for lead capture, email campaigns, and contact management. It can be self-hosted and includes form builders, landing pages, and lead tracking. The community edition is free under the GNU GPL license. ([Read more](/details/mautic.md)) `Open Source` `Self-Hosted` `Lead Capture` `Marketing Automation` `Free Plan`
 - [Scrapy](https://scrapy.org/) - Scrapy is an open-source web crawling and scraping framework for extracting structured data from websites. Developers use it to build lead lists and collect public B2B contact information at scale. It is released under the BSD license. ([Read more](/details/scrapy.md)) `Open Source` `Web Scraping` `Data Collection` `Python` `Free Plan`
+- [GMapsScraper](https://github.com/gmapsscraper/gmapsscraper) - Open-source Chrome extension, REST API, and MCP server that extracts Google Maps business leads (names, phones, emails, ratings) for local prospecting. Freemium product at https://gmapsscraper.io. `Open Source` `Web Scraping` `Lead Capture` `Chrome Extension` `Freemium`
 
 ## Prospecting Extensions
 
