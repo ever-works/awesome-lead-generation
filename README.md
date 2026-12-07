@@ -5,9 +5,9 @@ A curated directory of B2B contact data, enrichment APIs, intent data and prospe
 ## 📑 Table of Contents
 
 - [B2B Contact Data (7)](#b2b-contact-data)
-- [Data Enrichment APIs (4)](#data-enrichment-apis)
+- [Data Enrichment APIs (5)](#data-enrichment-apis)
 - [Intent Data (2)](#intent-data)
-- [Lead Capture (3)](#lead-capture)
+- [Lead Capture (4)](#lead-capture)
 - [Open Source (2)](#open-source)
 - [Prospecting Extensions (5)](#prospecting-extensions)
 
@@ -25,6 +25,7 @@ A curated directory of B2B contact data, enrichment APIs, intent data and prospe
 ## Data Enrichment APIs
 
 - [Clay](https://clay.com/) - Clay is a data enrichment and outreach automation platform that aggregates data from multiple providers to build lead lists and personalize messaging. It connects to CRMs and email tools for sales workflows. Usage-based paid plans are available. ([Read more](/details/clay.md)) `Data Enrichment APIs` `AI-Powered` `API` `Paid`
+- [Company Social Profile Finder](https://apify.com/publicrecords/company-social-profile-finder) - Company Social Profile Finder is an Apify Actor by Public Records that takes a company name, website or Google Maps listing and returns its LinkedIn, X, YouTube, Instagram and Facebook links, with the evidence for each. Links are read from the company's own site and are not verified against the networks. It runs through the Apify API with pay-per-use pricing. ([Read more](/details/company-social-profile-finder.md)) `Data Enrichment APIs` `API` `Paid`
 - [Dropcontact](https://dropcontact.com/) - Dropcontact is a B2B email finder and data enrichment API that cleans and completes contact information. It guarantees GDPR compliance and does not rely on scraping or databases. Paid plans are based on enrichment volume. ([Read more](/details/dropcontact.md)) `Data Enrichment APIs` `API` `Paid` `GDPR` `Email Verification`
 - [FullContact](https://www.fullcontact.com/) - FullContact is an identity resolution and data enrichment API for B2B and B2C customer profiles. It enriches email addresses or phone numbers with demographic, professional, and social data. Developers access the service via REST APIs with paid usage. ([Read more](/details/fullcontact.md)) `Data Enrichment APIs` `API` `Paid` `Developer Tools` `Identity Resolution`
 - [People Data Labs](https://www.peopledatalabs.com/) - People Data Labs is a B2B data provider offering APIs for person and company enrichment. It supplies structured profiles, job histories, and firmographic data to developers and data teams. Access is API-based with paid usage tiers. ([Read more](/details/people-data-labs.md)) `Data Enrichment APIs` `API` `Paid` `Developer Tools`
@@ -37,6 +38,7 @@ A curated directory of B2B contact data, enrichment APIs, intent data and prospe
 ## Lead Capture
 
 - [Albacross](https://albacross.com/) - Albacross is a B2B lead generation tool that identifies website visitors and provides company details for outreach. It includes lead capture forms, visitor tracking, and integrations with CRM and advertising platforms. Free and paid plans are offered. ([Read more](/details/albacross.md)) `Lead Capture` `Intent Data` `Freemium` `Paid` `Website Visitor Identification`
+- [GMapsScraper](https://gmapsscraper.io/) - GMapsScraper extracts Google Maps business leads (names, phones, emails, websites and ratings) to CSV, Excel or JSON through a browser extension and a developer API. It is freemium, with free credits, monthly plans and one-time search packs. ([Read more](/details/gmapsscraper.md)) `Lead Capture` `API` `Freemium` `Chrome Extension`
 - [Hunter](https://hunter.io/) - Hunter is an email finder and verifier that helps users locate professional email addresses associated with a domain. It offers a Chrome extension, bulk tasks, and API access for lead capture. A free plan with limited searches is available. ([Read more](/details/hunter.md)) `Lead Capture` `API` `Freemium` `Paid` `Chrome Extension`
 - [Snov.io](https://snov.io/) - Snov.io is a lead generation and email outreach toolkit featuring an email finder, verifier, and drip campaign sender. It includes a Chrome extension for capturing leads from LinkedIn and websites. A free plan and paid subscriptions are offered. ([Read more](/details/snov-io.md)) `Lead Capture` `Prospecting Extensions` `Freemium` `Paid` `Email Verification`
 
